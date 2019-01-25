@@ -27,4 +27,5 @@ Custom properties IDs as well as metric IDs should be allocated in custom ranges
 Initial public version, as same level as used in April 2017 training in Bangalore
 
 ## Version 2.0.0
-Future version : move to Master Files and bundled with Master File Compiler    
+Moved to Master Files for the metric tree fragment generation
+Bundled with Master File Compiler and its Tutorial as .PDF
