@@ -29,3 +29,6 @@ Initial public version, as same level as used in April 2017 training in Bangalor
 ## Version 2.0.0
 Moved to Master Files for the metric tree fragment generation
 Bundled with Master File Compiler and its Tutorial as .PDF
+
+## Version 2.1.0
+Update 2021 for latest Master File compiler and technics.   
